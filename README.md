@@ -77,3 +77,12 @@ Apply: email [chopmob@gmail.com](mailto:chopmob@gmail.com).
 ## License
 
 Apache-2.0. Copyright 2026 AlgoVoi. Preserve the `NOTICE` in any distribution.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
+- [`algovoi-journey-ref`](https://github.com/chopmob-cloud/algovoi-journey-ref): journey references, which chain these delegations into a whole task
+- [`algovoi-revocation-ref`](https://github.com/chopmob-cloud/algovoi-revocation-ref): content-addressed revocation envelopes for Keystone
+- [`algovoi-execution-ref`](https://github.com/chopmob-cloud/algovoi-execution-ref): decision-bound execution evidence bound to the keystone
+<!-- related:end -->
