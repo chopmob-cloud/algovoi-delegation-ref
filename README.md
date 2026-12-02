@@ -81,8 +81,14 @@ Apache-2.0. Copyright 2026 AlgoVoi. Preserve the `NOTICE` in any distribution.
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **identity** category — [browse the identity category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aidentity).
+
 - [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
 - [`algovoi-journey-ref`](https://github.com/chopmob-cloud/algovoi-journey-ref): journey references, which chain these delegations into a whole task
 - [`algovoi-revocation-ref`](https://github.com/chopmob-cloud/algovoi-revocation-ref): content-addressed revocation envelopes for Keystone
 - [`algovoi-execution-ref`](https://github.com/chopmob-cloud/algovoi-execution-ref): decision-bound execution evidence bound to the keystone
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): Conformance vector sets for JCS RFC 8785 canonicalisation across x402, AP2, A2A, MPP receipt anchor sets
+- [`algovoi-key-credential-binding`](https://github.com/chopmob-cloud/algovoi-key-credential-binding): RFC 9421 key-to-credential binding: reference verifier and conformance vectors (Python + TypeScript)
+- [`algovoi-keystone-alias`](https://github.com/chopmob-cloud/algovoi-keystone-alias): Keystone L2 alias layering over the RFC 8785 JCS substrate: resolve @aliases to concrete refs, then canonicalize
+- [`algovoi-multi-chain-wallet-auth`](https://github.com/chopmob-cloud/algovoi-multi-chain-wallet-auth): Multi-chain wallet authentication primitives (EVM/Algorand/VOI/Solana/Stellar/Hedera/Tempo/ARC)
 <!-- related:end -->
